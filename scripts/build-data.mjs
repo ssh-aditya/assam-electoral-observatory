@@ -1,0 +1,17 @@
+import {readFile, mkdir, writeFile, rename} from "node:fs/promises";
+import {createHash} from "node:crypto";
+import {gunzipSync} from "node:zlib";
+import {aggregate} from "./aggregate.mjs";
+const revision="46a5735c2c4a0ad707f17dfd3ec4a808d24c7d52";
+const sha256="5feabf87713d3a3a5570729034caa0cd56b4a2eb5678cb4dc3494fec0df82835";
+const source="https://raw.githubusercontent.com/in-rolls/electoral_rolls_assam_2026/"+revision+"/dataset/parts.csv.gz";
+const path=process.argv[2];
+if(!path)throw Error("Usage: node scripts/build-data.mjs path/to/parts.csv.gz");
+const bytes=await readFile(path);
+if(createHash("sha256").update(bytes).digest("hex")!==sha256)throw Error("Input differs from pinned upstream checksum");
+const rows=aggregate(new TextDecoder("utf-8",{fatal:true}).decode(gunzipSync(bytes,{maxOutputLength:100_000_000})));
+const payload={schema:1,snapshot:"2026-02-10",source,revision,sha256,parts:31486,total:24958139,constituencies:rows};
+await mkdir("data",{recursive:true});
+await writeFile("data/assam-2026.json.tmp",JSON.stringify(payload,null,2)+"\n");
+await rename("data/assam-2026.json.tmp","data/assam-2026.json");
+console.log("Validated 126 constituency aggregates; wrote data/assam-2026.json");
