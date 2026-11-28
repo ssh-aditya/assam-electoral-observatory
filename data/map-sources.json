@@ -1,0 +1,10 @@
+{
+  "title": "Assam parliamentary constituency boundaries",
+  "author": "Shijith P. K.",
+  "source": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/assam_ls_new_borders.geojson",
+  "license": "The Unlicense",
+  "license_url": "https://github.com/shijithpk/2024_maps_supplement/blob/ea7b72fc761815bfd2392b19793d5af2deb52455/LICENSE",
+  "note": "Approximate 2024 Lok Sabha polygons georeferenced by the contributor from election authority maps. Display geometry simplified to 0.004 degrees and projected with a local equirectangular projection. These are parliamentary constituencies under the 2023 delimitation.",
+  "crosswalk": "https://github.com/skthewimp/india-constituency-maps/blob/efceae39d3922f04fc5ea91106b7b316bf8ddf8f/redelimited/assam2023_assembly_list.csv",
+  "order": "https://egazette.gov.in/WriteReadData/2023/248037.pdf"
+}

@@ -2,3 +2,4 @@
 *.jsonl.gz
 *.parquet
 *.tmp
+dist/

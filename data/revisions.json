@@ -1,0 +1,230 @@
+{
+  "boundaryVintage": "Assam delimitation 2023",
+  "measure": "Electors on published state rolls; February 2026 excludes service electors.",
+  "sources": {
+    "pib24": {
+      "publisher": "Election Commission of India via PIB",
+      "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2005189",
+      "date": "2024-02-09"
+    },
+    "sentinel25": {
+      "publisher": "The Sentinel, reporting Election Department, Assam",
+      "url": "https://www.sentinelassam.com/topheadlines/assam-final-electoral-roll-2025-with-24861979-voters-published-in-state",
+      "date": "2025-01-07"
+    },
+    "air26": {
+      "publisher": "Akashvani News, reporting CEO Assam",
+      "url": "https://newsonair.gov.in/assams-election-commission-publishes-final-voter-list-for-special-revision/",
+      "date": "2026-02-10"
+    },
+    "eci26": {
+      "publisher": "Election Commission of India via PIB",
+      "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/mar/doc2026315824801.pdf",
+      "date": "2026-03-15"
+    },
+    "deo26": {
+      "publisher": "India Today NE, reporting DEO Sonitpur",
+      "url": "https://www.indiatodayne.in/assam/story/assam-final-electoral-roll-2026-published-in-sonitpur-after-completion-of-special-revision-1344207-2026-02-10",
+      "date": "2026-02-10"
+    },
+    "pti26": {
+      "publisher": "PTI via DT Next, reporting CEO Assam",
+      "url": "https://www.dtnext.in/news/national/assams-draft-voters-roll-under-special-summary-revision-has-219-lakh-more-names-than-post-sr-list",
+      "date": "2026-11-12"
+    }
+  },
+  "stateSnapshots": [
+    {
+      "date": "2024-02-08",
+      "stage": "final",
+      "total": 24301960,
+      "source": "pib24"
+    },
+    {
+      "date": "2024-10-29",
+      "stage": "draft",
+      "total": 24628673,
+      "source": "sentinel25"
+    },
+    {
+      "date": "2025-01-06",
+      "stage": "final",
+      "total": 24861979,
+      "source": "sentinel25"
+    },
+    {
+      "date": "2025-12-27",
+      "stage": "draft",
+      "total": 25201624,
+      "source": "air26"
+    },
+    {
+      "date": "2026-02-10",
+      "stage": "final",
+      "total": 24958139,
+      "source": "eci26"
+    },
+    {
+      "date": "2026-11-12",
+      "stage": "draft",
+      "total": 25176910,
+      "source": "pti26"
+    }
+  ],
+  "stateFlows": [
+    {
+      "from": "2026-02-10",
+      "to": "2026-11-12",
+      "added": 412344,
+      "deleted": 193573,
+      "source": "pti26"
+    }
+  ],
+  "acFlows": [
+    {
+      "revision": "Special Revision 2026",
+      "to": "2026-02-10",
+      "district": "Sonitpur",
+      "source": "deo26",
+      "rows": [
+        {
+          "id": 65,
+          "name": "Dhekiajuli",
+          "added": 5849,
+          "deleted": 10954,
+          "total": 223906
+        },
+        {
+          "id": 66,
+          "name": "Barchalla",
+          "added": 3920,
+          "deleted": 10241,
+          "total": 189645
+        },
+        {
+          "id": 67,
+          "name": "Tezpur",
+          "added": 2806,
+          "deleted": 8702,
+          "total": 175563
+        },
+        {
+          "id": 68,
+          "name": "Rangapara",
+          "added": 5768,
+          "deleted": 9086,
+          "total": 169029
+        },
+        {
+          "id": 69,
+          "name": "Naduar",
+          "added": 4082,
+          "deleted": 7732,
+          "total": 201494
+        }
+      ]
+    }
+  ],
+  "acSnapshots": [
+    {
+      "date": "2025-01-06",
+      "stage": "final",
+      "source": "sentinel25",
+      "rows": [
+        {
+          "id": 7,
+          "name": "Gauripur",
+          "total": 301664
+        },
+        {
+          "id": 11,
+          "name": "Mankachar",
+          "total": 304160
+        },
+        {
+          "id": 18,
+          "name": "Bongaigaon",
+          "total": 170065
+        },
+        {
+          "id": 24,
+          "name": "Barpeta",
+          "total": 171878
+        },
+        {
+          "id": 39,
+          "name": "Nalbari",
+          "total": 197933
+        },
+        {
+          "id": 51,
+          "name": "Dalgaon",
+          "total": 315065
+        },
+        {
+          "id": 60,
+          "name": "Nagaon-Batadraba",
+          "total": 202540
+        },
+        {
+          "id": 88,
+          "name": "Dibrugarh",
+          "total": 194376
+        },
+        {
+          "id": 96,
+          "name": "Sibsagar",
+          "total": 209238
+        },
+        {
+          "id": 98,
+          "name": "Majuli",
+          "total": 143531
+        },
+        {
+          "id": 100,
+          "name": "Jorhat",
+          "total": 148549
+        },
+        {
+          "id": 103,
+          "name": "Golaghat",
+          "total": 203956
+        },
+        {
+          "id": 112,
+          "name": "Amri",
+          "total": 98729
+        },
+        {
+          "id": 118,
+          "name": "Silchar",
+          "total": 219619
+        }
+      ]
+    },
+    {
+      "date": "2026-11-12",
+      "stage": "draft",
+      "source": "pti26",
+      "rows": [
+        {
+          "id": 51,
+          "name": "Dalgaon",
+          "total": 325746
+        },
+        {
+          "id": 112,
+          "name": "Amri",
+          "total": 101509
+        }
+      ]
+    }
+  ],
+  "qualityNotes": [
+    {
+      "source": "deo26",
+      "issue": "Five reported AC deletion counts sum to 46,715. The same release reports a district total of 46,714. Preserve the five published AC values and flag the one-count discrepancy."
+    }
+  ]
+}
